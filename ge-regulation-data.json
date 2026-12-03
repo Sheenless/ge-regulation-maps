@@ -3,7 +3,7 @@
     "title": "Crop Gene Editing Regulation Status by Country",
     "source": "Heaton M, Ngure GM & Daujotaite, 2026, Crop Gene Editing Regulation Tracker",
     "url": "https://cropgeregulations.com",
-    "last_updated": "2026-09-04",
+    "last_updated": "2026-12-03",
     "key_type": "ISO 3166-1 numeric",
     "statuses": {
       "distinct": "GE recognised as distinct from GM",
@@ -21,7 +21,7 @@
       "legislation_url": "https://www.magyp.gob.ar/sitio/areas/biotecnologia/conabia/marco_regulatorio_nbt.php",
       "year_established": 2015,
       "regulatory_body": "Argentine Biosafety Commission (CONABIA)",
-      "summary": "Argentina was the first country in the world to establish a regulatory framework specifically for gene-edited crops, through Decision 173/2015. Gene-edited products without foreign DNA are classified as conventional and exempt from GMO regulation. This product-based, foreign-DNA criterion has become an international regulatory standard — the 'Argentina model'.",
+      "summary": "Argentina was the first country in the world to establish a regulatory framework specifically for gene-edited crops, through Resolution 173/2015. Gene-edited products without foreign DNA are classified as conventional and exempt from GMO regulation. This product-based, foreign-DNA criterion has become an international regulatory standard — the 'Argentina model'. The procedure was extended to animals and microorganisms in 2019 and updated by Resolution 21/2021. Resolution 24/2026 (March 2026) refined when a product contains a 'novel combination of genetic material': all three conditions must be met, namely stable introduced genetic material, a change that could not arise naturally or through conventional breeding, and a new expression product outside the species' gene pool. As a result, chromosomal inversions, rearrangements and duplications of the species' own genes can be treated as conventional. The update also allows several edited lines in one dossier and simplifies consultations on hypothetical products. By May 2026, 216 prior consultations had been assessed (77% plants, 13% microorganisms, 10% animals), with a maximum response time of 80 days. Separately, Resolution 255/2026 replaced the 2011 GMO assessment framework.",
       "approach": "Product-based, case-by-case. Developers submit a dossier to CONABIA, which determines whether the product contains stable foreign DNA.",
       "further_reading_url": "https://cropgeregulations.com/argentinas-updated-approach-to-new-breeding-techniques/"
     },
@@ -76,7 +76,7 @@
       "legislation_url": "https://antigo.mctic.gov.br/mctic/opencms/legislacao/outros_atos/resolucoes/Resolucao_Normativa_CTNBio_n_16_de_15012018.html",
       "year_established": 2018,
       "regulatory_body": "National Technical Commission on Biosafety (CTNBio)",
-      "summary": "CTNBio established a framework for gene-edited crops through Normative Resolution No. 16 (RN16), issued 15 January 2018. RN16 defines 'Innovative Precision Improvement Techniques' (TIMPs) and allows developers to seek a determination on GMO classification. Products without recombinant DNA/RNA in the final product are eligible for non-GMO classification. In December 2024, MARA issued five biosafety certificates for gene-edited events, including the first gene-edited rice event approved for domestic cultivation.",
+      "summary": "CTNBio established a framework for gene-edited crops through Normative Resolution No. 16 (RN16), issued 15 January 2018. RN16 defines 'Innovative Precision Improvement Techniques' (TIMPs) and allows developers to seek a determination on GMO classification. Products without recombinant DNA/RNA in the final product are eligible for non-GMO classification and then proceed through the relevant sectoral authorities without further CTNBio assessment. CTNBio has classified gene-edited soybean (drought tolerance), maize and dsRNA-based insect-control products as non-GMO, and in February 2026 ruled that a gene-edited Valencia orange and a gene-edited eucalyptus were conventional. As of May 2026, CTNBio was considering possible updates, mainly for human-health applications, while the agricultural framework was regarded as working well.",
       "approach": "Product-based, consultation procedure. Products without recombinant DNA/RNA in the final product are classified as conventional.",
       "further_reading_url": "https://cropgeregulations.com/locations/south-america/"
     },
@@ -105,11 +105,11 @@
     "124": {
       "name": "Canada",
       "status": "distinct",
-      "legislation": "Health Canada, Guidance on Products of Plant Breeding (Novel Food Regulations, Division 28). CFIA Guidelines 2022",
+      "legislation": "Health Canada, Guidance on the Novelty Interpretation of Products of Plant Breeding (2022; Novel Food Regulations, Division 28). CFIA guidance on plants with novel traits (May 2023) and novel feeds (May 2024)",
       "legislation_url": "https://www.canada.ca/en/health-canada/services/food-nutrition/genetically-modified-foods-other-novel-foods/scientific-opinion-regulation-gene-edited-plant-products-within-context-division-28-food-drug-regulations.html",
       "year_established": 2022,
       "regulatory_body": "Health Canada and Canadian Food Inspection Agency (CFIA)",
-      "summary": "Canada's regulatory system evaluates crops based on novelty of traits rather than breeding method. In May 2022, Health Canada published updated guidance clarifying that gene-edited crops meeting criteria for non-novel food are treated as conventional and do not require pre-market safety assessment. In May 2024, CFIA confirmed that gene-edited plants used in livestock feed are safe. A voluntary transparency initiative allows developers to notify Health Canada of non-novel gene-edited products.",
+      "summary": "Canada's regulatory system evaluates crops based on novelty of traits rather than breeding method. In May 2022, Health Canada published updated guidance clarifying that gene-edited crops meeting criteria for non-novel food are treated as conventional and do not require pre-market safety assessment. In May 2023, CFIA updated its guidance on the environmental release of plants with novel traits, and in May 2024 it published novelty triggers for gene-edited feed ingredients. A voluntary transparency initiative allows developers to notify Health Canada of non-novel gene-edited products.",
       "approach": "Product-based, trait-focused. Gene-edited crops without novel traits are treated as conventional and exempt from pre-market safety evaluation.",
       "further_reading_url": "https://crispr-gene-editing-regs-tracker.geneticliteracyproject.org/canada-crops-food/"
     },
@@ -131,7 +131,7 @@
       "legislation_url": "https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileName?fileName=MARA%20Issues%20First%20Ever%20Gene-Editing%20Guidelines_Beijing_China%20-%20People%27s%20Republic%20of_01-26-2022.pdf",
       "year_established": 2022,
       "regulatory_body": "Ministry of Agriculture and Rural Affairs (MARA)",
-      "summary": "MARA issued China's first gene-editing guidelines in January 2022, establishing application procedures for gene-edited plants without exogenous genes. These plants undergo a simplified safety evaluation compared to traditional GMOs, bypassing the lengthy multi-phase field trial process. In April 2023, MARA issued supplementary rules clarifying classification criteria. MARA has begun issuing biosafety certificates for gene-edited crop events. Plants that introduce exogenous genes remain subject to full GMO safety evaluation.",
+      "summary": "MARA issued China's first gene-editing guidelines in January 2022, establishing application procedures for gene-edited plants without exogenous genes. These plants undergo a simplified safety evaluation compared to traditional GMOs, bypassing the lengthy multi-phase field trial process. In April 2023, MARA issued supplementary rules clarifying classification criteria. In December 2024, MARA issued five biosafety certificates for gene-edited events, including the first gene-edited rice event approved for domestic cultivation. Plants that introduce exogenous genes remain subject to full GMO safety evaluation.",
       "approach": "Product-based, streamlined evaluation. Gene-edited plants without exogenous genes undergo simplified safety assessment compared to full GMO review.",
       "further_reading_url": "https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileName?fileName=MARA%20Issues%20First%20Ever%20Gene-Editing%20Guidelines_Beijing_China%20-%20People%27s%20Republic%20of_01-26-2022.pdf"
     },
@@ -142,20 +142,20 @@
       "legislation_url": "https://www.ica.gov.co/getattachment/e4b3a97e-b44e-4974-8bb0-f3b947063e67/2022R22991.aspx",
       "year_established": 2018,
       "regulatory_body": "Instituto Colombiano Agropecuario (ICA)",
-      "summary": "Colombia's framework was originally established by ICA Resolution No. 29299/2018 and extended by Resolution No. 00022991 (November 2022), which broadened scope to cover animals in addition to crop plants. Only products containing stable foreign genetic material are classified as Living Modified Organisms. Products without foreign DNA are treated as conventional.",
+      "summary": "Colombia's framework was originally established by ICA Resolution No. 29299/2018 and extended by Resolution No. 00022991 (November 2022), which broadened scope to cover animals in addition to crop plants. Only products containing stable foreign genetic material are classified as Living Modified Organisms. Products without foreign DNA are treated as conventional. By May 2026, ICA had received 20 applications, covering rice, banana, sorghum, maize, blackberry and soybean, and its first animal cases: a PRRS-resistant pig, classified as conventional, and heat-tolerant SLICK cattle. ICA issues determinations within 30 working days.",
       "approach": "Product-based, case-by-case. Central criterion is presence or absence of stable foreign genetic material.",
       "further_reading_url": "https://cropgeregulations.com/locations/south-america/"
     },
     "188": {
       "name": "Costa Rica",
       "status": "distinct",
-      "legislation": "Updated biotechnology regulatory framework, November 2023",
+      "legislation": "Executive Decree No. 26921-MAG (Regulation to the Plant Protection Law No. 7664), amended 2023",
       "legislation_url": "",
       "year_established": 2023,
-      "regulatory_body": "",
-      "summary": "Costa Rica updated its biotechnology regulatory framework in November 2023, facilitating the utilisation of innovative biotechnologies and reducing barriers to common applications of modern biotechnology. Under the new regulation, products created with innovative biotechnologies including gene editing are treated as equivalent to conventional products. A genome-edited banana variety resistant to sigatoka and fusarium wilt was expected to be the first genome-edited product commercialised in Costa Rica in 2024.",
-      "approach": "Product-based. Gene-edited products treated as equivalent to conventional products.",
-      "further_reading_url": ""
+      "regulatory_body": "State Phytosanitary Service (SFE), advised by the National Biosafety Technical Commission",
+      "summary": "Costa Rica amended Executive Decree No. 26921-MAG in 2023, operational from late 2023, to add a technical determination of whether an organism developed with new breeding techniques is a living modified organism (LMO). A product is regulated as an LMO only if it contains a 'novel combination of genetic material', defined as a stable insertion of genes or DNA sequences that could not be obtained through conventional breeding; otherwise it is treated as equivalent to a conventionally bred organism. The SFE issued four non-LMO determinations in 2024–2025, covering soybean, bananas with delayed ripening and reduced browning, and a processing tomato. Sorghum and a Black Sigatoka-tolerant banana were under review in May 2026. Determinations typically take three to four months. Costa Rica is considering adding criteria to handle inversions, duplications and cisgenesis.",
+      "approach": "Product-based, case-by-case determination by the SFE. Gene-edited products without a novel combination of genetic material are treated as equivalent to conventional products.",
+      "further_reading_url": "https://hdl.handle.net/11324/24672"
     },
     "191": {
       "name": "Croatia",
@@ -201,14 +201,25 @@
       "approach": "Product-based, case-by-case. National authorities must verify that NGT plants belong to category 1 (NGT-1), but their offspring do not need to be subsequently verified.",
       "further_reading_url": "https://cropgeregulations.com/eu-publishes-plan-to-deploy-ngt-framework-by-july-2028/"
     },
+    "214": {
+      "name": "Dominican Republic",
+      "status": "gm",
+      "legislation": "Law No. 219-15 on Biotechnology Safety (2015)",
+      "legislation_url": "",
+      "year_established": 2015,
+      "regulatory_body": "Ministry of Environment and Natural Resources (Biodiversity Directorate); National Biosafety Commission (CONAB); Ministry of Agriculture",
+      "summary": "The Dominican Republic regulates living modified organisms under Law 219-15 on Biotechnology Safety, with the Ministry of Environment as the Cartagena Protocol focal point; implementing regulations were in final public consultation in 2026. There is no specific procedure for gene-edited products, so no pathway yet exists for treating them differently from GMOs. Applications for a gene-edited banana and a PRRS-resistant pig were redirected from the Ministry of Environment to the Ministry of Agriculture's single window; neither had been decided by May 2026. The government has requested technical assistance to develop gene-editing guidelines.",
+      "approach": "No gene-editing framework. LMO legislation (Law 219-15) applies, and gene-edited products have no separate pathway.",
+      "further_reading_url": "https://hdl.handle.net/11324/24672"
+    },
     "218": {
       "name": "Ecuador",
       "status": "distinct",
-      "legislation": "Ministry of Agriculture, Livestock, and Fisheries. Ministerial Agreement No. 063/2023",
+      "legislation": "Ministry of Agriculture and Livestock. Ministerial Agreement No. 063/2023",
       "legislation_url": "http://servicios.agricultura.gob.ec/mag01/pdfs/aministerial/2023/063-2023_acuerdo_ministerial_guia_tecnica_edicion_genetica_vf_numerado-signed.pdf",
       "year_established": 2023,
-      "regulatory_body": "Ministry of Agriculture, Livestock, and Fisheries (MAGAP)",
-      "summary": "Ecuador operates within a constrained framework — Article 401 of the 2008 Constitution declares Ecuador a GMO-free country. However, Ministerial Agreement No. 063/2023 established that only organisms containing recombinant or foreign DNA qualify as GMOs, creating a definitional exemption for transgene-free gene-edited products. The first application under this framework was submitted in October 2024 for a gene-edited banana variety developed in response to Fusarium wilt TR4 pressure.",
+      "regulatory_body": "Ministry of Agriculture and Livestock (MAG), advised by the Seed Technical Committee (INIAP, Agrocalidad, MAG)",
+      "summary": "Ecuador operates within a constrained framework — Article 401 of the 2008 Constitution declares Ecuador a GMO-free country. However, Article 230(a) of the 2019 Regulations to the Organic Environmental Code excludes organisms without recombinant or foreign DNA from GMO regulation, and Ministerial Agreement No. 063/2023 (13 September 2023) set out the procedure for applying this exemption to gene-edited seeds. The first application under this framework was submitted in October 2024 for a gene-edited banana variety developed in response to Fusarium wilt TR4 pressure. Between 2025 and 2026, seven positive determinations were issued, covering rice (herbicide and ALS-inhibitor tolerance), blackberry, delayed-ripening banana and sorghum. None had been registered, imported or commercialised by May 2026.",
       "approach": "Definitional exclusion. Transgene-free gene-edited products fall outside the GMO definition under the Organic Code of the Environment (2019), without overriding the constitutional prohibition.",
       "further_reading_url": "https://cropgeregulations.com/locations/south-america/"
     },
@@ -219,7 +230,7 @@
       "legislation_url": "https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileName?fileName=Agricultural%20Biotechnology%20Annual_San%20Salvador_El%20Salvador_ES2024-0006.pdf",
       "year_established": 2019,
       "regulatory_body": "",
-      "summary": "El Salvador is a signatory to the 2019 inter-ministerial Technical Resolution (RT 65:06.01:18) with Honduras and Guatemala, agreeing that gene-edited crops without transgenic DNA should be regulated as conventional crops on a case-by-case basis. The agreement requires each country to create a national advisory committee for risk assessment of living modified organisms for agricultural use. Full domestic implementation of the streamlined procedures has been anticipated but not confirmed.",
+      "summary": "El Salvador is a signatory to the 2019 inter-ministerial Technical Resolution (RT 65:06.01:18) with Honduras and Guatemala, agreeing that gene-edited crops without transgenic DNA should be regulated as conventional crops on a case-by-case basis. The agreement requires each country to create a national advisory committee for risk assessment of living modified organisms for agricultural use. Full domestic implementation of the streamlined procedures has been anticipated but not confirmed. As of May 2026, El Salvador had not yet adopted RT 65:06.01:18 domestically, but a formal regulatory proposal covering transgenic and gene-edited plants and animals was in legal review.",
       "approach": "Product-based (under regional agreement). Gene-edited products without transgenic DNA to be treated as conventional.",
       "further_reading_url": "https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileName?fileName=Agricultural%20Biotechnology%20Annual_San%20Salvador_El%20Salvador_ES2024-0006.pdf"
     },
@@ -314,22 +325,22 @@
     "320": {
       "name": "Guatemala",
       "status": "distinct",
-      "legislation": "Ministerio de Agricultura, Ganadería y Alimentación (MAGA). Resolution No. UA 60-2019. Inter-ministerial Technical Resolution RT 65:06.01:18",
+      "legislation": "Ministerio de Agricultura, Ganadería y Alimentación (MAGA). Resolution No. UA 60-2019. Inter-ministerial Technical Resolution RT 65:06.01:18. Ministerial Agreements 270-2019 (creating CTBAG) and 271-2019 (technical procedures manual)",
       "legislation_url": "https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileName?fileName=Biotechnology%20and%20Other%20New%20Production%20Technologies%20Annual_Guatemala%20City_Guatemala GT2025-0012.pdf",
       "year_established": 2019,
-      "regulatory_body": "Ministerio de Agricultura, Ganadería y Alimentación (MAGA)",
-      "summary": "Guatemala adopted Resolution No. UA 60-2019, establishing a regulatory pathway for gene-edited crops. As part of the 2019 inter-ministerial Technical Resolution (RT 65:06.01:18) signed with Honduras and El Salvador, Guatemala exempts gene-edited organisms without stable integration of exogenous DNA from GMO regulation. Products are evaluated on a case-by-case basis, with determination of gene-edited plant classification falling under MAGA jurisdiction.",
+      "regulatory_body": "Ministerio de Agricultura, Ganadería y Alimentación (MAGA), Dirección de Fitozoogenética y Recursos Nativos; advised by the Agricultural Biosafety Technical Committee (CTBAG)",
+      "summary": "Guatemala adopted Resolution No. UA 60-2019, establishing a regulatory pathway for gene-edited crops. As part of the 2019 inter-ministerial Technical Resolution (RT 65:06.01:18) signed with Honduras and El Salvador, Guatemala exempts gene-edited organisms without stable integration of exogenous DNA from GMO regulation. Products are evaluated on a case-by-case basis, with determination of gene-edited plant classification falling under MAGA jurisdiction. Activity paused in 2022–2024, when the biotechnology department had no technical staff, and resumed in 2025. On 19 December 2025, MAGA issued a certificate authorising field trials of a long-shelf-life gene-edited banana assessed as a conventional organism, and an application for a Fusarium TR4-resistant banana was received. The rules currently cover plants only.",
       "approach": "Product-based, case-by-case. Gene-edited products without exogenous DNA regulated as conventional.",
       "further_reading_url": ""
     },
     "340": {
       "name": "Honduras",
       "status": "distinct",
-      "legislation": "SENASA. Streamlined authorisation procedure for NBTs, 2019. Inter-ministerial Technical Resolution RT 65:06.01:18",
-      "legislation_url": "",
+      "legislation": "SENASA Board Agreement No. 08/2019 (Acuerdo 8-SENASA-2019). Inter-ministerial Technical Resolution RT 65:06.01:18",
+      "legislation_url": "http://extwprlegs1.fao.org/docs/pdf/hon190734.pdf",
       "year_established": 2019,
       "regulatory_body": "National Service of Agrifood Health and Safety (SENASA), National Biotechnology and Agricultural Biosafety Committee (CNBBA)",
-      "summary": "Honduras became the first country in Central America to regulate products of new breeding techniques (NBTs) when SENASA published a resolution establishing a streamlined authorisation procedure in 2019. As part of the inter-ministerial Technical Resolution (RT 65:06.01:18) signed with Guatemala and El Salvador, gene-edited crops that do not fulfil the definition of transgenic GMOs are regulated as conventional crops. The simplified procedure shortens approval timelines for gene-edited products.",
+      "summary": "Honduras became the first country in Central America to regulate products of new breeding techniques (NBTs) when SENASA published a resolution establishing a streamlined authorisation procedure in 2019. As part of the inter-ministerial Technical Resolution (RT 65:06.01:18) signed with Guatemala and El Salvador, gene-edited crops that do not fulfil the definition of transgenic GMOs are regulated as conventional crops. The simplified procedure shortens approval timelines for gene-edited products. The consultation is voluntary and free, applies to plants only, and has a 45-day maximum. Since 2022, SENASA has determined eight gene-edited products to be non-LMOs: a lettuce with reduced bitterness and seven banana varieties with reduced browning, longer shelf life, Black Sigatoka tolerance or Fusarium TR4 resistance. Extending the rules to animals has been proposed but faces political obstacles.",
       "approach": "Product-based, case-by-case. Gene-edited products without transgenic DNA regulated as conventional crops under streamlined procedure.",
       "further_reading_url": "https://publications.iadb.org/en/genome-editing-latin-america-regional-regulatory-overview?__cf_chl_f_tk=i4AuuzQcNFR1lmyl6dnx2grtmSkvgZ0tzMHewQU0NCg-1782901889-1.0.1.1-4vt5bwRa6_mJeI.E57.bzSy1vqMKxAUawAR3CzSJ7PM"
     },
@@ -527,7 +538,7 @@
       "legislation_url": "",
       "year_established": 2005,
       "regulatory_body": "SEMARNAT (Secretariat of Environment and Natural Resources), SENASICA (National Service of Agri-food Health, Safety, and Quality)",
-      "summary": "Mexico has been deliberating on how to regulate gene editing separately from traditional GMOs since at least 2016, but no specific gene-editing framework has been enacted. Scientists across Mexico have called on the government to establish evidence-based regulations distinguishing CRISPR and similar technologies from GMOs. A 2021 presidential decree called for the phase-out of glyphosate and restrictions on GE corn importation, adding further complexity. SEMARNAT handles environmental risk assessment while SENASICA oversees agricultural health and safety.",
+      "summary": "Mexico has been deliberating on how to regulate gene editing separately from traditional GMOs since at least 2016, but no specific gene-editing framework has been enacted. Scientists across Mexico have called on the government to establish evidence-based regulations distinguishing CRISPR and similar technologies from GMOs. A 2021 presidential decree called for the phase-out of glyphosate and restrictions on GE corn importation, adding further complexity. SEMARNAT handles environmental risk assessment while SENASICA oversees agricultural health and safety. The constitutional restriction applies specifically to maize (mainly native and white maize for food); GM cotton is grown and GM yellow maize and soybean are imported. As of May 2026, there was still no procedure for gene-edited products, which officials at an IICA regional workshop attributed to the absence of a policy position rather than a lack of technical capacity.",
       "approach": "Currently no specific gene-editing framework. Gene-edited crops assessed under existing GMO biosafety legislation.",
       "further_reading_url": "https://revistas.juridicas.unam.mx/index.php/mexican-law-review/article/download/7717/9684/9702  "
     },
@@ -633,11 +644,11 @@
     "600": {
       "name": "Paraguay",
       "status": "distinct",
-      "legislation": "Ministry of Agriculture and Livestock. Resolution No. 842/2019",
+      "legislation": "Ministry of Agriculture and Livestock (MAG). Resolution No. 842/2019",
       "legislation_url": "https://conbio.mag.gov.py/media/ckfinder/files/RES.N842%2010%20DE%20JULIO%20DE%202019%20NBT.pdf",
       "year_established": 2019,
       "regulatory_body": "National Commission on Agricultural and Forestry Biosafety (CONBIO)",
-      "summary": "Paraguay established its gene editing regulatory framework in 2019 through CONBIO Resolution No. 842. Classification is determined on a case-by-case basis according to whether the final product contains foreign DNA. Paraguay was among the earlier Latin American adopters of a GE-specific regulatory pathway, following Argentina, Brazil, and Chile.",
+      "summary": "Paraguay established its gene editing regulatory framework in 2019 through MAG Resolution No. 842/2019, which created a prior-consultation form assessed by CONBIO. Classification is determined on a case-by-case basis according to whether the final product contains foreign DNA. Paraguay was among the earlier Latin American adopters of a GE-specific regulatory pathway, following Argentina, Brazil, and Chile. By May 2026, CONBIO had assessed four consultations (rice, maize, sorghum and soybean), all classified as equivalent to conventional.",
       "approach": "Product-based, case-by-case. Classification determined by presence or absence of foreign DNA in the final product.",
       "further_reading_url": "https://cropgeregulations.com/locations/south-america/"
     },
@@ -824,7 +835,7 @@
       "legislation_url": "https://medios.presidencia.gub.uy/legal/2024/decretos/03/mgap_18.pdf",
       "year_established": 2024,
       "regulatory_body": "Ministry of Livestock, Agriculture, and Fisheries (MGAP)",
-      "summary": "Uruguay established its gene editing regulatory framework through Decree 84/024, announced 18 March 2024, making it one of the more recent Latin American adopters. The decree established a Technical Working Group process to determine on a case-by-case basis whether a gene-edited product should be classified as a GMO, with the central criterion being the presence or absence of foreign DNA in the final product. Uruguay's framework is consistent with the broader regional convergence around the product-based foreign-DNA criterion that has emerged across Latin America since Argentina's 2015 decision.",
+      "summary": "Uruguay established its gene editing regulatory framework through Decree 84/024, announced 18 March 2024, making it one of the more recent Latin American adopters. The decree established a Technical Working Group process to determine on a case-by-case basis whether a gene-edited product should be classified as a GMO, with the central criterion being the presence or absence of foreign DNA in the final product. Uruguay's framework is consistent with the broader regional convergence around the product-based foreign-DNA criterion that has emerged across Latin America since Argentina's 2015 decision. By May 2026, five applications had been submitted (four plants, one animal), all classified as non-GMO; reviews take up to 90 days.",
       "approach": "Product-based, case-by-case via Technical Working Group. Central criterion is presence or absence of foreign DNA.",
       "further_reading_url": "https://cropgeregulations.com/locations/south-america/"
     },
@@ -835,9 +846,20 @@
       "legislation_url": "https://www.aphis.usda.gov/biotechnology/regulations/secure-rule",
       "year_established": 2020,
       "regulatory_body": "USDA Animal and Plant Health Inspection Service (APHIS), Environmental Protection Agency (EPA), Food and Drug Administration (FDA)",
-      "summary": "The SECURE Rule, finalised in May 2020, shifted USDA from process-based to product-based regulation, exempting gene-edited plants that could have been developed through conventional breeding from regulation under 7 CFR Part 340. However, in December 2024, the U.S. District Court for the Northern District of California vacated the SECURE Rule, and APHIS reinstated legacy pre-2020 regulations. The US regulatory framework operates through a Coordinated Framework involving USDA, EPA, and FDA. Despite the legal setback, gene-edited crops without foreign DNA have generally been treated as exempt from regulation across multiple administrations.",
+      "summary": "The SECURE Rule, finalised in May 2020, shifted USDA from process-based to product-based regulation, exempting gene-edited plants that could have been developed through conventional breeding from regulation under 7 CFR Part 340. However, in December 2024, the U.S. District Court for the Northern District of California vacated the SECURE Rule, and APHIS reinstated legacy pre-2020 regulations. The US regulatory framework operates through a Coordinated Framework involving USDA, EPA, and FDA. Despite the legal setback, gene-edited crops without foreign DNA have generally been treated as exempt from regulation across multiple administrations. In May 2026, APHIS published a request for information (docket APHIS-2026-0133) on a future framework, including possibly regulating modified organisms under 7 CFR Part 330. An interim final rule creating exemptions for certain products of biotechnology (RIN 0579-AE84) was sent to OMB for review in June 2026; its publication had not been confirmed as of December 2026.",
       "approach": "Product-based. APHIS evaluates whether modified organisms pose increased plant pest risk compared to conventionally bred plants. Multi-agency oversight through the Coordinated Framework.",
       "further_reading_url": "https://crispr-gene-editing-regs-tracker.geneticliteracyproject.org/united-states-crops-food/"
+    },
+    "862": {
+      "name": "Venezuela",
+      "status": "prohibited",
+      "legislation": "Seed Law (Ley de Semillas), Official Gazette No. 6.207 Extraordinary, 28 December 2015. Biological Diversity Management Law (2008)",
+      "legislation_url": "https://www.asambleanacional.gob.ve/leyes/sancionadas/ley-de-semillas",
+      "year_established": 2015,
+      "regulatory_body": "Ministry of People's Power for Ecosocialism (MINEC), with the National Biosafety Commission (advisory)",
+      "summary": "Venezuela's 2015 Seed Law prohibits the release, use and multiplication of transgenic seeds. Authorities interpret the Cartagena Protocol strictly, treating any genetically manipulated organism, including gene-edited ones, as a GMO, so gene-edited crops fall under the same prohibition on commercial cultivation. Biosafety oversight is shared across several ministries led by MINEC, and repeated institutional reorganisations have limited the National Biosafety Commission's capacity. Venezuela has recently resumed participation in regional regulatory discussions and has identified the need for gene-editing guidelines.",
+      "approach": "Precautionary. Gene-edited organisms are treated as GMOs, and transgenic seed is prohibited under the 2015 Seed Law.",
+      "further_reading_url": "https://hdl.handle.net/11324/24672"
     },
     "704": {
       "name": "Vietnam",
